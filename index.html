@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oliver & Stina gifter sig</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Oliver & Stina</h1>
+    <p>Vi gifter oss den 24 juli 2027</p>
+    <img src="brollop.jpg" alt="Bild på Oliver och Stina">
+  </header>
+
+  <main class="flik-container">
+    <!-- Dolda knappar som håller koll på vald flik -->
+    <input type="radio" name="brollopsflikar" id="flik-plats" checked>
+    <input type="radio" name="brollopsflikar" id="flik-osa">
+    <input type="radio" name="brollopsflikar" id="flik-info">
+    <input type="radio" name="brollopsflikar" id="flik-halltider">
+    <input type="radio" name="brollopsflikar" id="flik-boende">
+
+    <!-- Klickbara flikar -->
+    <nav class="flik-meny">
+      <label for="flik-plats">Plats & Tid</label>
+      <label for="flik-osa">OSA</label>
+      <label for="flik-info">Viktig info!</label>
+      <label for="flik-halltider">Hålltider</label>
+      <label for="flik-boende">Boende</label>
+    </nav>
+
+    <!-- Innehåll Flik 1 -->
+    <section class="flik-innehall" id="innehall-plats">
+      <h2>Plats & Tid</h2>
+      <p>Bröllopet äger rum i Östhammar på Societetshuset Källör.</p>
+      <img src="Societetshuset.jpg" alt="Bild på Societetshuset">
+    </section>
+
+    <!-- Innehåll Flik 2 -->
+    <section class="flik-innehall" id="innehall-osa">
+      <h2>OSA</h2>
+      <p>Meddela oss senast <strong>1 mars</strong> om ni kan komma.</p>
+      <p>OSA genom att klicka här: <a href="mailto:oliverochstina20270724@gmail.com">oliverochstina20270724@gmail.com</a></p>
+    </section>
+
+    <!-- Innehåll Flik 3 -->
+    <section class="flik-innehall" id="innehall-info">
+      <h2>Viktig info!</h2>
+      <p>Klädkod är sommarfin! Här kommer några bilder som ni kan använda till inspiration.</p>
+    </section>
+
+    <!-- Innehåll Flik 4 -->
+    <section class="flik-innehall" id="innehall-halltider">
+      <h2>Hålltider för dagen - Denna del ska uppdateras</h2>
+      <ul>
+        <li><strong>Klockslag 1</strong> – Samling på bra plats och vandring till vigseln</li>
+        <li><strong>Klockslag 2</strong> – Vigsel på plats i närheten av Societetshuset</li>
+        <li><strong>Klockslag 3</strong> – Brudskål och mingel i trädgården</li>
+        <li><strong>Klockslag 4</strong> – Middag och tal</li>
+        <li><strong>Klockslag 5</strong> – Bröllopstårta och dans</li>
+      </ul>
+    </section>
+
+    <!-- Innehåll Flik 5: Boende -->
+    <section class="flik-innehall" id="innehall-boende">
+      <h2>Boende</h2>
+      <p>För er som vill sova över i Östhammar finns det två trevliga alternativ i närheten av Societetshuset:</p>
+      <ul>
+        <li><strong>Johanssons gårdshotell</strong> – Kort promenadavstånd från festlokalen. Hotell med få rum. </li>
+        <li><strong>Klackskärs camping</strong> – Kort prommenad från festlokal. Det finns campingtomt och stugor. Bokning av boende öppnar i februari.</li>
+      </ul>
+      <p><em>Det vore trevligt om alla som sover över vill äta frukost med oss dagen efter på Johanssons gårdshotell. Skicka det på mail till oss senast första maj. Man får betala själv för frukost. </em></p>
+    </section>
+  </main>
+
+</body>
+</html>
