@@ -113,6 +113,22 @@ img {
   display: block;
 }
 
+/* --- GALLERI FÖR KLÄDKODSINSPIRATION --- */
+.inspirations-galleri {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.inspirations-galleri img {
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0;
+}
+
 /* Inställningar som bara gäller på mobiler (skärmar smalare än 600px) */
 @media (max-width: 600px) {
   
