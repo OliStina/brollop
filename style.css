@@ -5,6 +5,7 @@ body {
   text-align: center;
   margin: 10px 20px;
   padding: 0;
+  overflow-x: hidden;
 }
 
 header {
@@ -58,6 +59,43 @@ img {
   border-radius: 12px;
   margin-top: 20px;
 }
+
+/* --- BLADDEKORATION RUNT BRÖLLOPSBILDEN --- */
+.brollop-ram {
+  position: relative;
+  display: inline-block;
+  margin-top: 25px;
+  max-width: 90%;
+}
+
+.brollop-ram img {
+  margin-top: 0;
+  display: block;
+  border: 32px solid #F8F8FF;
+  border-radius: 0;
+  box-sizing: border-box;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.blad-dekor {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.uppe-vanster {
+  top: -22px;
+  left: -22px;
+}
+
+.nere-hoger {
+  bottom: -22px;
+  right: -22px;
+  transform: rotate(180deg);
+}
+
 
 /* --- FLIK-FUNKTIONEN --- */
 
@@ -141,6 +179,26 @@ img {
   header {
     padding: 40px 15px 10px;
   }
+
+  .brollop-ram {
+    max-width: 85%;
+  }
+
+  .blad-dekor {
+    width: 105px;
+    height: 105px;
+  }
+
+  .uppe-vanster {
+    top: -15px;
+    left: -15px;
+  }
+
+  .nere-hoger {
+    bottom: -15px;
+    right: -15px;
+  }
+
 
   .flik-container {
     padding: 0 15px 30px;
